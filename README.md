@@ -97,10 +97,10 @@ npm install -g @google/gemini-cli@nightly
 
 Integrate Gemini CLI directly into your GitHub workflows with [**Gemini CLI GitHub Action**](https://github.com/google-github-actions/run-gemini-cli):
 
-- **Pull Request Reviews**: Automated code review with contextual feedback and suggestions
-- **Issue Triage**: Automated labeling and prioritization of GitHub issues based on content analysis
-- **On-demand Assistance**: Mention `@gemini-cli` in issues and pull requests for help with debugging, explanations, or task delegation
-- **Custom Workflows**: Build automated, scheduled and on-demand workflows tailored to your team's needs
+- **Pull Request Reviews**: Automated code review with contextual feedback.
+- **Issue Triage**: Automated labeling and prioritization of GitHub issues.
+- **On-demand Assistance**: Mention `@gemini-cli` in issues and PRs for help.
+- **Custom Workflows**: Build automated, scheduled, and on-demand workflows.
 
 ## 🔐 Authentication Options
 
